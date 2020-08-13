@@ -1,2 +1,0 @@
-Got es un manejador de versiones que registra los cambios efectuados en archivos de computadoras permitiendo la colaboración entre personas.
-Se va a tener una aplicación de consola que se elabora en C++ la cual debe de ejecutar los comandos que ingrese el usuario, se debe de desarrollar un REST API que se desarrollara en el lenguaje a gusto del programador, este ultimo tiene que conectarse a una base de datos desarollada en MySQL que guardara todo lo que envíe el usuario
