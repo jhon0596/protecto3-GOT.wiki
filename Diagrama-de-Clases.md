@@ -1,1 +1,3 @@
 ![Untitled Diagram (3)](https://user-images.githubusercontent.com/38565604/89955523-73d20880-dbf0-11ea-97ef-23f5529a8503.png)
+
+En el diagrama anterior tenemos un una clase que se asocia con la clase Repositorio, con el método de create para la creación de un nuevo repositorio, adicionalmente esta clase se relaciona con la clase Archivo que es la estructura de los datos que se ocupan guardar, esta clase tambien se asocia con una clase ListaCambios la cual almacena todos los cambios que se realicen al archivo. La clase Md5 es usada para devolver un id cuando se crea un archivo
